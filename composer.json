@@ -1,11 +1,11 @@
 {
-    "name": "your/reponame",
-    "description": "Common shareable functionality",
+    "name": "zuzsso/netutils",
+    "description": "Common shareable networking functionality",
     "type": "library",
     "authors": [
         {
-            "name": "you",
-            "email": "you@yourserver.com"
+            "name": "Nicolas Santamaria",
+            "email": "ndsans@gmail.com"
         }
     ],
     "minimum-stability": "stable",
@@ -17,19 +17,20 @@
     },
     "autoload": {
         "psr-4": {
-            "YourProject\\": "src/"
+            "NetUtils\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "YourProject\\Tests\\": "tests/"
+            "NetUtils\\Tests\\": "tests/"
         }
     },
     "require": {
         "php": "^8.3",
         "php-di/php-di": "^7.0",
         "ext-json": "*",
-        "zuzsso/di-manifest": "v2.0.0"
+        "zuzsso/di-manifest": "v2.0.0",
+        "ext-curl": "*"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5"

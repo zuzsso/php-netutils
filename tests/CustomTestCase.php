@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace YourProject\Tests;
+namespace NetUtils\Tests;
 
 use DI\Container;
 use PHPUnit\Framework\TestCase;
